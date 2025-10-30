@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewData["Title"] = "EditarPagamento";
+}
+
+<h1>EditarPagamento</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="EditarPagamento">
+        <label>Id: </label>
+        <input type="number" name="CadPagamento" />
+        <label>Nome: </label>
+        <input type="text" name="NomeUsuario" />
+        <label>Data de Emissao: </label>
+        <input type="text" name="DataEmissao" />
+        <label>Vencimento do Cartao: </label>
+        <input type="text" name="VencimentoCartao" />
+        <label>CVV: </label>
+        <input type="number" name="CVV" />
+        <button action="submit">Alterar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

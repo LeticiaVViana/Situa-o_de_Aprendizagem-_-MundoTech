@@ -1,0 +1,18 @@
+﻿
+@{
+    ViewData["Title"] = "DeletarLocalEntrega";
+}
+
+<h1>Deletar Local Entrega:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="DeletarLocalEntrega">
+        <label>Digite seu Cadastro de Entrega: </label>
+        <input type="number" name="CadEntrega" />
+
+        <button action="submit">Deletar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

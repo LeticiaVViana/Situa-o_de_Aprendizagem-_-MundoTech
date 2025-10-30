@@ -1,0 +1,25 @@
+﻿
+@{
+    ViewData["Title"] = "ListarLocalEntrega";
+}
+
+<h1>Listar Local Entrega:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="ListarLocalEntrega">
+        <label>Id: </label>
+        <input type="number" name="CadEntrega" />
+        <button action="submit">Listar</button>
+    </form>
+</div>
+
+<p>Status: @ViewData["Message"]</p>
+<br />
+<p>CadEntrega: @ViewData["CadEntregaEncontrado"]</p>
+<p>NumeroCasa: @ViewData["NumeroCasaEncontrado"]</p>
+<p>Bairro: @ViewData["bairroEncontrado"]</p>
+<p>Cidade: @ViewData["CidadeEncontrada"]</p>
+<p>Estado: @ViewData["EstadoEncontrado"]</p>
+<p>CEP: @ViewData["CEPEncontrado"]</p>
+<p>Rua: @ViewData["RuaEncontrada"]</p>

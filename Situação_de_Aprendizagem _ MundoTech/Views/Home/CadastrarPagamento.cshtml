@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewData["Title"] = "CadastrarPagamento";
+}
+
+<h1>Cadastrar Pagamento:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="CadastrarPagamento">
+        <label>Nome do Usario do Cartão: </label>
+        <input type="text" name="NomeUsuario" />
+        <label>Data de Emissao: </label>
+        <input type="text" name="DataEmissao" />
+        <label>Vencimento do Cartao: </label>
+        <input type="text" name="VencimentoCartao" />
+        <label>CVV: </label>
+        <input type="number" name="CVV" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+<p>@ViewData["Message"]</p>

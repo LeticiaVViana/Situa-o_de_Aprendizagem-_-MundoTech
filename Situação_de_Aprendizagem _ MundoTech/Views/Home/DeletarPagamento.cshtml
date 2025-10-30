@@ -1,0 +1,18 @@
+﻿
+@{
+    ViewData["Title"] = "DeletarPagamento";
+}
+
+<h1>Deletar Pagamento:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="DeletarPagamento">
+        <label>Digite seu Cadastro de Pagamento: </label>
+        <input type="number" name="CadPagamento" />
+
+        <button action="submit">Deletar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

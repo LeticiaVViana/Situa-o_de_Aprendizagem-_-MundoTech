@@ -1,0 +1,17 @@
+﻿
+@{
+    ViewData["Title"] = "Deletar";
+}
+
+<h1>Excluir Usuario:</h1>
+<div class="text-center">
+
+    <form method="post" asp-action="Deletar">
+        <label>Digite seu CPF: </label>
+        <input type="text" name="CPF" />
+
+        <button action="submit">Deletar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

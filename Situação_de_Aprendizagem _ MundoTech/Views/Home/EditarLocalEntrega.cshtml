@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewData["Title"] = "EditarLocalEntrega";
+}
+
+<h1>Editar Local Entrega:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="EditarLocalEntrega">
+        <label>Id: </label>
+        <input type="text" name="CadEntrega" />
+        <label>Numero Casa: </label>
+        <input type="number" name="NumeroCasa" />
+        <label>Bairro: </label>
+        <input type="text" name="bairro" />
+        <label>Cidade: </label>
+        <input type="text" name="cidade" />
+        <label>Estado: </label>
+        <input type="text" name="estado" />
+        <label>CEP: </label>
+        <input type="number" name="CEP" />
+        <label>Rua: </label>
+        <input type="text" name="rua" />
+        <button action="submit">Alterar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

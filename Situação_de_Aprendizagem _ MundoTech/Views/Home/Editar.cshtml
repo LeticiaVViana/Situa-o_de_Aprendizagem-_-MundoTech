@@ -1,0 +1,27 @@
+﻿
+@{
+    ViewData["Title"] = "Editar";
+}
+
+<h1>Editar</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="Editar">
+        <label>Id: </label>
+        <input type="text" name="CadPessoa" />
+        <label>Nome: </label>
+        <input type="text" name="nome" />
+        <label>Sobrenome: </label>
+        <input type="text" name="sobrenome" />
+        <label>Idade: </label>
+        <input type="number" name="idade" />
+        <label>Telefone: </label>
+        <input type="number" name="CadTelefone" />
+        <label>Email: </label>
+        <input type="text" name="CadEmail" />
+        <button action="submit">Alterar</button>
+    </form>
+</div>
+
+<p>@ViewData["Message"]</p>

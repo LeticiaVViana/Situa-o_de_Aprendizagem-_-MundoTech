@@ -1,0 +1,26 @@
+﻿
+@{
+    ViewData["Title"] = "CadastrarLocalEntrega";
+}
+
+<h1>Cadastrar Entrega:</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="CadastrarLocalEntrega">
+        <label>Numero da Casa: </label>
+        <input type="number" name="NumeroCasa" />
+        <label>Bairro: </label>
+        <input type="text" name="bairro" />
+        <label>Cidade: </label>
+        <input type="text" name="cidade" />
+        <label>Estado: </label>
+        <input type="text" name="estado" />
+        <label>CEP: </label>
+        <input type="number" name="CEP" />
+        <label>Rua: </label>
+        <input type="text" name="rua" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+<p>@ViewData["Message"]</p>
